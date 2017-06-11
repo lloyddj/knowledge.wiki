@@ -1,5 +1,3 @@
-# Command-Line Tricks
-
 ## Record serial traffic
 
 ```
